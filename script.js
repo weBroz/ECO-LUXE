@@ -196,3 +196,59 @@ window.addEventListener("load", () => {
     document.body.style.opacity = "1";
 
 });
+
+// Before & After Slider
+const baTrack = document.getElementById("baTrack");
+const baDotsWrap = document.getElementById("baDots");
+
+if (baTrack && baDotsWrap) {
+
+    const baSlides = Array.from(baTrack.children);
+
+    baSlides.forEach((_, i) => {
+
+        const dot = document.createElement("span");
+        if (i === 0) dot.classList.add("is-active");
+
+        dot.addEventListener("click", () => {
+            baTrack.scrollTo({
+                left: baSlides[i].offsetLeft,
+                behavior: "smooth"
+            });
+        });
+
+        baDotsWrap.appendChild(dot);
+
+    });
+
+    const baDots = Array.from(baDotsWrap.children);
+    let baTicking = false;
+
+    baTrack.addEventListener("scroll", () => {
+
+        if (baTicking) return;
+        baTicking = true;
+
+        requestAnimationFrame(() => {
+
+            const center = baTrack.scrollLeft + baTrack.clientWidth / 2;
+            let closest = 0;
+            let closestDist = Infinity;
+
+            baSlides.forEach((slide, i) => {
+                const slideCenter = slide.offsetLeft + slide.offsetWidth / 2;
+                const dist = Math.abs(slideCenter - center);
+                if (dist < closestDist) {
+                    closestDist = dist;
+                    closest = i;
+                }
+            });
+
+            baDots.forEach((d, i) => d.classList.toggle("is-active", i === closest));
+            baTicking = false;
+
+        });
+
+    }, { passive: true });
+
+}
