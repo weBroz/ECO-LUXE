@@ -197,6 +197,42 @@ window.addEventListener("load", () => {
 
 });
 
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    const WHATSAPP_NUMBER = "917356071695";
+
+    contactForm.addEventListener("submit", (e) => {
+
+        e.preventDefault();
+
+        const name = document.getElementById("cfName").value.trim();
+        const phone = document.getElementById("cfPhone").value.trim();
+        const message = document.getElementById("cfMessage").value.trim();
+
+        const text =
+            "New Enquiry - ECO-LUXE Cleaning\n" +
+            "Name: " + name + "\n" +
+            "Phone: " + phone + "\n" +
+            "Message: " + message;
+
+        if (navigator.clipboard) {
+            navigator.clipboard.writeText(text).catch(() => {});
+        }
+
+        const waUrl =
+            "https://wa.me/" + WHATSAPP_NUMBER +
+            "?text=" + encodeURIComponent(text);
+
+        window.open(waUrl, "_blank");
+
+        contactForm.reset();
+
+    });
+
+}
+
 // Before & After Slider
 const baTrack = document.getElementById("baTrack");
 const baDotsWrap = document.getElementById("baDots");
