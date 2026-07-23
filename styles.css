@@ -493,8 +493,11 @@ nav a:hover {
     text-align: center;
 }
 
-.stat h2 {
+.stat h2,
+.stat .counter {
     font-size: 3.5rem;
+    font-weight: 700;
+    display: block;
     margin-bottom: 10px;
 }
 
@@ -569,8 +572,10 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-.testimonial h4 {
+.testimonial h4,
+.testimonial .author {
     color: var(--color-primary-green);
+    font-weight: 600;
 }
 
 /* ================= CTA ================= */
