@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Crawl-delay: 10
+
+Host: eco-luxe-cleaning-solutions.vercel.app
 
 Sitemap: https://eco-luxe-cleaning-solutions.vercel.app/sitemap.xml

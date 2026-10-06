@@ -8,7 +8,7 @@
     <title>Eco-Friendly Home &amp; Office Cleaning Services in Kochi | Eco-Luxe</title>
 
     <meta name="description"
-        content="Professional eco-friendly cleaning in Kochi &amp; Ernakulam — home deep cleaning, sofa &amp; mattress cleaning, water tank cleaning, office cleaning. Safe products, trained staff. Book now.">
+        content="Professional eco-friendly home &amp; office cleaning in Kochi &mdash; sofa, mattress, water tank &amp; deep cleaning. Safe products, on-time experts. Book now.">
 
     <link rel="canonical" href="https://eco-luxe-cleaning-solutions.vercel.app/">
 
@@ -16,15 +16,20 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://eco-luxe-cleaning-solutions.vercel.app/">
     <meta property="og:title" content="Eco-Friendly Home &amp; Office Cleaning Services in Kochi | Eco-Luxe">
-    <meta property="og:description" content="Professional eco-friendly cleaning in Kochi &amp; Ernakulam — home deep cleaning, sofa &amp; mattress cleaning, water tank cleaning, office cleaning. Safe products, trained staff. Book now.">
+    <meta property="og:description" content="Professional eco-friendly home &amp; office cleaning in Kochi &mdash; sofa, mattress, water tank &amp; deep cleaning. Safe products, on-time experts. Book now.">
     <meta property="og:image" content="https://eco-luxe-cleaning-solutions.vercel.app/h.png">
+    <meta property="og:image:width" content="1060">
+    <meta property="og:image:height" content="940">
     <meta property="og:site_name" content="Eco-Luxe Cleaning Solutions">
+
+    <!-- TODO: replace h.png with a 1200x630 (1.91:1) image for optimal OG summary_large_image display on FB/Twitter. Current h.png is 1060x940 (portrait), which will be cropped/letterboxed. -->
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Eco-Friendly Home &amp; Office Cleaning Services in Kochi | Eco-Luxe">
-    <meta name="twitter:description" content="Professional eco-friendly cleaning in Kochi &amp; Ernakulam — home deep cleaning, sofa &amp; mattress cleaning, water tank cleaning, office cleaning. Safe products, trained staff. Book now.">
+    <meta name="twitter:description" content="Professional eco-friendly home &amp; office cleaning in Kochi &mdash; sofa, mattress, water tank &amp; deep cleaning. Safe products, on-time experts. Book now.">
     <meta name="twitter:image" content="https://eco-luxe-cleaning-solutions.vercel.app/h.png">
+    <!-- TODO: same 1200x630 replacement applies to twitter:image as above. -->
 
     <link rel="stylesheet" href="styles.css">
 
@@ -36,26 +41,33 @@
 
     <script src="https://kit.fontawesome.com/4d1f2b5b35.js" crossorigin="anonymous"></script>
 
-    <!-- JSON-LD Structured Data (LocalBusiness) -->
+    <!-- JSON-LD Structured Data (CleaningService) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
+      "@type": "CleaningService",
       "name": "Eco-Luxe Cleaning Solutions",
       "image": "https://eco-luxe-cleaning-solutions.vercel.app/h.png",
       "url": "https://eco-luxe-cleaning-solutions.vercel.app/",
       "description": "Professional eco-friendly home & office cleaning services in Kochi & Ernakulam.",
-      /* TODO: add real phone / social URLs */
-      /* "telephone": "+91-XXXXXXXXXX", */
-      /* "sameAs": [
-        "https://www.facebook.com/your-page",
-        "https://www.instagram.com/your-handle"
-      ], */
+      "telephone": "+91 73560 71695",
+      "sameAs": [
+        "https://www.instagram.com/ecoluxecleaningsolution/",
+        "https://www.justdial.com/Ernakulam/ECO-LUXE-CLEANING-SOLUTION-Near-Sevana-Medical-Shop-Edappally-Edapally/0484PX484-X484-260417224029-W9I5_BZDET",
+        "https://maps.app.goo.gl/xLf37sGpZbFHdrWA7"
+      ],
+      "urlGoogleBusiness": "https://maps.app.goo.gl/xLf37sGpZbFHdrWA7",
+      "email": "mailto:ecoluxecleaningsolution@gmail.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kochi",
-        "addressRegion": "Ernakulam, Kerala",
+        "addressRegion": "Ernakulam",
         "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 9.9312,
+        "longitude": 76.2673
       },
       "areaServed": [
         {
@@ -184,6 +196,58 @@
     }
     </script>
 
+    <!-- Real customer reviews (visible on page, mirrored here as structured data). Ratings/dates omitted because they are not known -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Review",
+      "itemReviewed": {
+        "@type": "CleaningService",
+        "name": "Eco-Luxe Cleaning Solutions"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Sarah Sebastian"
+          },
+          "reviewBody": "Fantastic service! Our home has never looked this fresh."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Lakshmi Vinod"
+          },
+          "reviewBody": "Professional staff and amazing attention to detail."
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Rekha S"
+          },
+          "reviewBody": "Highly recommended for anyone who values quality."
+        }
+      ]
+    }
+    </script>
+
+    <!-- AggregateRating for the business. Only fill ratingValue/reviewCount with real numbers. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Eco-Luxe Cleaning Solutions",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "109"
+      }
+    }
+    </script>
+
 </head>
 
 <body>
@@ -252,7 +316,7 @@
 
                 <span>Comfort</span>
 
-                & Peace
+                &amp; Peace
 
                 Into Every Home in Kochi.
 
@@ -422,7 +486,7 @@
 
                     <i class="fa-solid fa-couch"></i>
 
-                    <h3>Sofa & Upholstery Cleaning in Kochi</h3>
+                    <h3>Sofa &amp; Upholstery Cleaning in Kochi</h3>
 
                     <p>
 
@@ -449,7 +513,7 @@
                 <div class="card reveal">
     <i class="fa-solid fa-droplet"></i>
     <h3>Water Tank Cleaning in Kochi</h3>
-    <p>Draining, sludge removal & disinfection for safe drinking water.</p>
+    <p>Draining, sludge removal &amp; disinfection for safe drinking water.</p>
 </div>
 
 <div class="card reveal">
@@ -700,19 +764,25 @@
 
             <div class="testimonial-grid">
 
-                <div class="testimonial reveal">
-                    <p>"Fantastic service! Our home has never looked this fresh."</p>
-                    <p class="author">— Sarah Sebastian</p>
+                <div class="testimonial reveal" itemscope itemtype="https://schema.org/Review">
+                    <p itemprop="reviewBody">"Fantastic service! Our home has never looked this fresh."</p>
+                    <p class="author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                        <span itemprop="name">Sarah Sebastian</span>
+                    </p>
                 </div>
 
-                <div class="testimonial reveal">
-                    <p>"Professional staff and amazing attention to detail."</p>
-                    <p class="author">— Lakshmi Vinod</p>
+                <div class="testimonial reveal" itemscope itemtype="https://schema.org/Review">
+                    <p itemprop="reviewBody">"Professional staff and amazing attention to detail."</p>
+                    <p class="author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                        <span itemprop="name">Lakshmi Vinod</span>
+                    </p>
                 </div>
 
-                <div class="testimonial reveal">
-                    <p>"Highly recommended for anyone who values quality."</p>
-                    <p class="author">— Rekha S</p>
+                <div class="testimonial reveal" itemscope itemtype="https://schema.org/Review">
+                    <p itemprop="reviewBody">"Highly recommended for anyone who values quality."</p>
+                    <p class="author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                        <span itemprop="name">Rekha S</span>
+                    </p>
                 </div>
 
             </div>
@@ -778,7 +848,7 @@
 
     </footer>
 
-    <button id="topBtn">
+    <button id="topBtn" type="button" aria-label="Scroll to top">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
