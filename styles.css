@@ -578,6 +578,93 @@ nav a:hover {
     font-weight: 600;
 }
 
+.review-summary {
+    color: var(--color-text-muted);
+    margin-top: 12px;
+}
+
+.review-stars {
+    color: var(--color-accent-orange);
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+}
+
+.testimonial .review-source {
+    display: block;
+    margin-top: 4px;
+    font-size: .8rem;
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+
+/* ================= FAQ ================= */
+
+.faq {
+    background: var(--color-bg-light);
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: auto;
+    display: grid;
+    gap: 14px;
+}
+
+.faq-item {
+    background: #fff;
+    border: 1px solid var(--color-card-border);
+    border-radius: 18px;
+    padding: 0 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .03);
+}
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 22px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-weight: 600;
+    color: var(--color-primary-green);
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    flex: 0 0 auto;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--color-secondary-green);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.faq-item[open] summary::after {
+    content: "\2212";
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid var(--color-secondary-green);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+.faq-item p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+    margin: 0 0 22px;
+}
+
 /* ================= CTA ================= */
 
 .cta {
@@ -639,6 +726,98 @@ nav a:hover {
     cursor: pointer;
 }
 
+.contact-info {
+    max-width: 700px;
+    margin: 30px auto 0;
+    text-align: center;
+    color: var(--color-text-muted);
+    line-height: 1.8;
+}
+
+.contact-info strong {
+    color: var(--color-primary-green);
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 22px;
+    border: 1px solid #d8e8f5;
+    border-radius: 40px;
+    background: #fff;
+    color: var(--color-primary-green);
+    font-size: .95rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+    background: var(--color-secondary-green);
+    border-color: var(--color-secondary-green);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/poppins-300.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('assets/fonts/poppins-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('assets/fonts/poppins-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('assets/fonts/poppins-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('assets/fonts/poppins-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('assets/fonts/poppins-800.woff2') format('woff2');
+}
+
 /* ================= FOOTER ================= */
 
 footer {
@@ -655,6 +834,30 @@ footer img {
 
 footer p {
     opacity: .8;
+}
+
+footer .footer-credit {
+    margin-top: 12px;
+    font-size: .9rem;
+}
+
+footer .footer-credit a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, .55);
+    transition: border-color .3s ease;
+}
+
+footer .footer-credit a:hover,
+footer .footer-credit a:focus-visible {
+    border-color: #fff;
+}
+
+footer .footer-credit a span {
+    display: inline-block;
+    font-size: .8em;
+    margin-left: 2px;
 }
 
 @media(min-width:993px) {
